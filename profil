@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Lydya. S </title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {margin: 0; padding: 0; box-sizing: border-box;}
+    body {font-family: 'Poppins', sans-serif; background: #fcefe9; color: #333;}
+
+    /* Page wrapper */
+    .page {height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 2rem;}
+    .page1 {background: #fcefe9;}
+    .page2 {background: #fff5f1;}
+
+    /* Page 1 */
+    .profile-container {display: flex; align-items: center; gap: 2rem; max-width: 1000px;}
+    .profile-text {flex: 1;}
+    .profile-text h1 {font-size: 2.5rem; line-height: 1.3;}
+    .highlight {background: yellow;}
+    .profile-text p {margin: 1rem 0; font-size: 1rem; line-height: 1.6;}
+    .btn {background: black; color: white; padding: 0.8rem 1.5rem; text-decoration: none; border-radius: 4px; display: inline-block; margin-top: 1rem;}
+    .profile-img img {width: 350px; border-radius: 12px;}
+
+    /* Page 2 */
+    .columns {display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; max-width: 1100px; margin-top: 2rem;}
+    .column {background: #fff; padding: 2rem; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);}
+    .column h3 {margin-bottom: 1rem; color: #222;}
+
+    /* Animated icons */
+    .animated-icons {position: absolute; bottom: 20px; display: flex; gap: 1.5rem;}
+    .icon {width: 25px; height: 25px; border-radius: 50%; background: #ff6680; animation: bounce 2s infinite;}
+    .icon:nth-child(2) {background: #ffaa33; animation-delay: 0.3s;}
+    .icon:nth-child(3) {background: #44ccff; animation-delay: 0.6s;}
+
+    @keyframes bounce {
+      0%, 100% {transform: translateY(0);}
+      50% {transform: translateY(-15px);}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <section class="page page1">
+    <div class="profile-container">
+      <div class="profile-text">
+        <h1>Let’s grow Together <br> from the skills you mster to a business <span class="highlight">inside out.</span></h1>
+        <p>Saya memadukan lensa dan bunga untuk menghadirkan karya penuh estetika dan bisa dikenang setiap lirikan mata.</p>
+        <p>Saya percaya seni terbaik adalah yang mampu membuat orang tersenyum dan merasa dikenang.</p>
+        <a href="#page2" class="btn">Discover More</a>
+      </div>
+      <div class="profile-img">
+        <img src="https://i.imgur.com/wQYD5FS.jpeg[/img]" alt="Profile Photo">
+      </div>
+    </div>
+  </section>
+        <img src="https://i.imgur.com/YeFae8g.png[/img]" alt="Profile Photo">
+  <!-- PAGE 2 -->
+  <section class="page page2" id="page2">
+    <h2 style="font-size:2rem; margin-bottom:1rem;">Explore More</h2>
+    <div class="columns">
+      <div class="column">
+        <h3>About Me</h3>
+        <p>Berbagi pengalaman dalam fashion, fotografi, dan kreativitas untuk membangun identitas personal yang lebih kuat.</p>
+        <p>Fotografi & kerajinan bunga: dua bahasa seni yang saya gunakan untuk merangkai kisah saya.</p>
+      </div>
+      <div class="column">
+        <h3>Services</h3>
+        <p>Membantu kamu dalam styling, editing foto, hingga membuat design gift dari kreasi yang ditampilkan disosial media.</p>
+      </div>
+      <div class="column">
+        <h3>Contact</h3>
+        <p>Hubungi saya untuk kolaborasi, proyek kreatif, atau sekadar diskusi ide menarik seputar fashion & design.</p>
+      </div>
+    </div>
+
+    <!-- Animated Icons -->
+    <div class="animated-icons">
+      <div class="icon"></div>
+      <div class="icon"></div>
+      <div class="icon"></div>
+    </div>
+  </section>
+
+</body>
+</html>
